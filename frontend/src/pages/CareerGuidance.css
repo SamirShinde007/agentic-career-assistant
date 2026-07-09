@@ -1,0 +1,163 @@
+.cg-page { padding-bottom: 80px; }
+.cg-container { display: flex; flex-direction: column; gap: 28px; max-width: 900px; }
+
+.cg-form h2 { font-size: 1.3rem; margin-bottom: 20px; }
+.cg-form-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.cg-field-full { grid-column: 1 / -1; }
+.cg-error {
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  background: rgba(239,68,68,0.08);
+  border: 1px solid rgba(239,68,68,0.2);
+  color: #f87171;
+  font-size: 0.9rem;
+  margin-top: 12px;
+}
+.cg-spin { animation: spin 1s linear infinite; }
+
+/* Loading */
+.cg-loading {
+  text-align: center;
+  padding: 48px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.cg-loading h3 { font-size: 1.2rem; }
+.cg-loading p { font-size: 0.9rem; color: var(--text-secondary); }
+
+/* Results */
+.cg-results { display: flex; flex-direction: column; gap: 28px; }
+.cg-section-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+}
+.cg-summary { border-left: 3px solid var(--accent-blue); }
+.cg-summary h3 { margin-bottom: 12px; font-size: 1rem; }
+.cg-summary p { color: var(--text-secondary); line-height: 1.8; }
+
+/* Career Paths */
+.cg-path-card { display: flex; flex-direction: column; gap: 12px; }
+.cg-path-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.cg-path-name { font-size: 1rem; font-weight: 700; }
+.cg-path-desc { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.6; }
+.cg-path-steps {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cg-path-steps li {
+  font-size: 0.83rem;
+  color: var(--text-secondary);
+  padding-left: 16px;
+  position: relative;
+}
+.cg-path-steps li::before { content: '→'; position: absolute; left: 0; color: var(--accent-blue); }
+
+/* Skills */
+.cg-skills-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+.cg-skills-label--green { color: var(--accent-green); }
+.cg-skill-gaps { display: flex; flex-direction: column; gap: 10px; }
+.cg-skill-gap {
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(255,255,255,0.03);
+  border: 1px solid var(--border);
+}
+.cg-skill-gap-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+.cg-skill-gap-name { font-weight: 600; font-size: 0.88rem; }
+.cg-skill-gap-reason { font-size: 0.78rem; color: var(--text-muted); }
+
+/* Roadmap */
+.cg-roadmap {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  padding-left: 28px;
+}
+.cg-roadmap::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 12px;
+  bottom: 12px;
+  width: 2px;
+  background: linear-gradient(180deg, var(--accent-blue), var(--accent-violet));
+  opacity: 0.4;
+}
+.cg-roadmap-item { position: relative; padding-bottom: 28px; }
+.cg-roadmap-item:last-child { padding-bottom: 0; }
+.cg-roadmap-dot {
+  position: absolute;
+  left: -24px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--grad-primary);
+  box-shadow: 0 0 8px rgba(59,130,246,0.5);
+}
+.cg-roadmap-month {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-blue);
+  margin-bottom: 4px;
+}
+.cg-roadmap-focus { font-weight: 700; font-size: 1rem; margin-bottom: 8px; }
+.cg-roadmap-actions {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cg-roadmap-actions li {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  padding-left: 12px;
+  position: relative;
+}
+.cg-roadmap-actions li::before { content: '•'; position: absolute; left: 0; color: var(--accent-violet); }
+
+/* Certs */
+.cg-cert { display: flex; flex-direction: column; gap: 4px; transition: var(--transition); }
+.cg-cert:hover { border-color: var(--border-glow); transform: translateY(-2px); }
+.cg-cert-name { font-weight: 700; font-size: 0.95rem; }
+.cg-cert-provider { font-size: 0.78rem; color: var(--accent-blue); font-weight: 600; }
+.cg-cert-relevance { font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
+
+/* Salary */
+.cg-salary {}
+.cg-salary-item { text-align: center; padding: 16px; }
+.cg-salary-label { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.05em; }
+.cg-salary-value { font-size: 1.1rem; font-weight: 700; }
+.cg-salary-value--green { color: var(--accent-green); }
+
+/* Networking */
+.cg-networking { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.cg-networking li {
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: rgba(59,130,246,0.05);
+  border-left: 3px solid var(--accent-blue);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+  .cg-form-grid { grid-template-columns: 1fr; }
+}
